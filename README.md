@@ -10,6 +10,6 @@ Console-based login system: you can log into accounts using phone numbers, and o
 data/Telegram.exe - exe will use for creating new data catalogs(https://desktop.telegram.org/)
 data/proxies.txt - login:pass@ip:port - one proxy per line
 data/mega.txt - mega links with zip/rar(set in .env) file - one link per line
-<img width="590" height="327" alt="image" src="https://github.com/user-attachments/assets/d6fa3718-7e86-4587-aa88-de99dac531df" />
-<img width="561" height="221" alt="image" src="https://github.com/user-attachments/assets/e629d551-fb22-4522-a1c3-ec78441325ad" />
+
+<img width="1116" height="629" alt="image" src="https://github.com/user-attachments/assets/8bcc425c-fdec-40a9-a51d-90ccc1c5104c" />
 
